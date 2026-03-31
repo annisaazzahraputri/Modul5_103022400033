@@ -1,0 +1,4 @@
+D:\Modul5_103022400033\Modul5_103022400033\obj\Debug\net10.0\Modul5_103022400033.GeneratedMSBuildEditorConfig.editorconfig
+D:\Modul5_103022400033\Modul5_103022400033\obj\Debug\net10.0\Modul5_103022400033.AssemblyInfoInputs.cache
+D:\Modul5_103022400033\Modul5_103022400033\obj\Debug\net10.0\Modul5_103022400033.AssemblyInfo.cs
+D:\Modul5_103022400033\Modul5_103022400033\obj\Debug\net10.0\Modul5_103022400033.csproj.CoreCompileInputs.cache
